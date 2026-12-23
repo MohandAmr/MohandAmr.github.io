@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e8714a'/><rect x='7' y='9' width='18' height='14' rx='3' fill='white'/></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Wallpaper: a drawing made of simple shapes. Its colours come from styles.css -->
+  <svg id="wallpaper" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" class="sky-top"/><stop offset="1" class="sky-low"/>
+      </linearGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#sky)"/>
+    <circle class="sun" cx="1010" cy="430" r="120"/>
+    <path class="h1" d="M0 560C220 470 380 500 590 545S980 420 1210 480s280 60 390 20V900H0Z"/>
+    <path class="h2" d="M0 640c190-20 330-110 560-60s360 110 600 50 330-70 440-30V900H0Z"/>
+    <path class="h3" d="M0 700c260 40 420-60 680-30s420 110 620 60 220-60 300-50V900H0Z"/>
+    <path class="h4" d="M0 800c200-60 480-50 760-10s560 20 840-50V900H0Z"/>
+  </svg>
+
+  <header id="menubar">
+    <strong id="os-name"></strong>
+    <span id="active-app">Desktop</span>
+    <span class="grow"></span>
+    <button id="search-btn" type="button">Search <kbd>Ctrl K</kbd></button>
+    <button id="theme-btn" type="button">Light mode</button>
+    <time id="bar-clock"></time>
+  </header>
+
+  <main id="desktop">
+    <h1 class="sr-only" id="page-title"></h1>
+    <nav id="icons" aria-label="Desktop icons"></nav>
+    <aside id="widgets" aria-label="Widgets">
+      <section class="widget">
+        <div id="big-clock"></div>
+        <div id="big-date"></div>
+        <p id="hello"></p>
+      </section>
+      <section class="widget" id="calendar" aria-label="Calendar"></section>
+      <section id="player" aria-label="Spotify player"></section>
+    </aside>
+    <div id="windows"></div>
+  </main>
+
+  <nav id="dock" aria-label="Apps"></nav>
+
+  <dialog id="search" aria-label="Search apps">
+    <input id="search-input" type="text" placeholder="Search apps and projects" autocomplete="off" aria-label="Search">
+    <div id="search-results"></div>
+  </dialog>
+
+  <noscript>This site needs JavaScript turned on.</noscript>
+  <script src="config.js"></script>
+  <script src="icons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

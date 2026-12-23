@@ -55,7 +55,8 @@
   </dialog>
 
   <noscript>This site needs JavaScript turned on.</noscript>
-  <script src="config.js"></script>
+  <!-- The changing number makes browsers load the newest config.js, not an old saved copy -->
+  <script>document.write('<script src="config.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
   <script src="icons.js"></script>
   <script src="script.js"></script>
 </body>

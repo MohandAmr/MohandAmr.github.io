@@ -100,6 +100,6 @@ const ME = {
   cv: "cv.pdf",          // the PDF file in this folder
   // In Spotify: Share, then "Copy link". A song, album or playlist works.
   // spotify = the small player on the desktop, playlist = the Spotify app in the dock
-  spotify: "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+  spotify: "https://open.spotify.com/track/46631VBdAu3LkySeMIHJtd?si=34e9527c83f2418d",
   playlist: "https://open.spotify.com/playlist/0dVN8YejILBjL9lPJVPXkY",
 };

@@ -8,7 +8,7 @@ const GRADIENTS = [
   ["white", "#ffffff", "#dfe2e8"], ["blue", "#5ac8fb", "#1468ee"], ["purple", "#c86df2", "#6238d8"],
   ["orange", "#ffb648", "#f0702a"], ["black", "#4a4a50", "#131316"], ["grey", "#e3e5ea", "#8d929c"],
   ["green", "#8be36b", "#24a344"], ["yellow", "#ffdc5e", "#f8b912"], ["folder", "#86d2fb", "#3fa4ec"],
-  ["folderback", "#4fb0ee", "#2d86d0"], ["steel", "#767b85", "#3f434b"],
+  ["folderback", "#4fb0ee", "#2d86d0"], ["teal", "#57dccb", "#1273a6"], ["steel", "#767b85", "#3f434b"],
 ];
 document.body.insertAdjacentHTML("afterbegin",
   `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${GRADIENTS.map(([id, top, low]) =>
@@ -75,6 +75,10 @@ const ART = {
     <path d="M24 72h38a11 11 0 0 0 0-22H40a11 11 0 0 1 0-22h27" fill="none" stroke="#0f6a2b" stroke-width="15" stroke-linecap="round"/>
     <path d="M24 71h38a10.500 10.500 0 0 0 0-21H40a11 11 0 0 1 0-22h27" fill="none" stroke="#f3ffe9" stroke-width="11" stroke-linecap="round"/>
     <circle cx="67" cy="26" r="2.300" fill="#17351d"/><path d="M73 29h8" stroke="#e5443b" stroke-width="3" stroke-linecap="round"/>`),
+
+  neural: app("teal", `
+    <path d="M27 34 50 24 73 50M27 34 50 50 73 50M27 34 50 76M27 66 50 24M27 66 50 50M27 66 50 76 73 50" stroke="#fff" stroke-opacity=".6" stroke-width="2.500" fill="none"/>
+    <g fill="#fff"><circle cx="27" cy="34" r="7"/><circle cx="27" cy="66" r="7"/><circle cx="50" cy="24" r="7"/><circle cx="50" cy="50" r="7"/><circle cx="50" cy="76" r="7"/></g><circle cx="73" cy="50" r="9" fill="#ffd166"/>`),
 
   settings: app("grey", `
     <circle cx="50" cy="50" r="33" fill="none" stroke="#4d525c" stroke-width="7" stroke-dasharray="4.320 4.320"/>

@@ -1,11 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark" data-wall="ocean">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23e8714a'/><rect x='7' y='9' width='18' height='14' rx='3' fill='white'/></svg>">
-  <link rel="stylesheet" href="styles.css">
+  <title>Mohand Amr Mostafa | Machine Learning Engineer</title>
+  <meta name="description" content="Machine Learning Engineer in Giza, Egypt. Computer vision and LLM projects in Python and PyTorch, on a desktop you can explore in your browser.">
+  <!-- The card people see when this link is shared on LinkedIn, WhatsApp and other apps -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohand Amr Mostafa | Machine Learning Engineer">
+  <meta property="og:description" content="Machine Learning Engineer in Giza, Egypt. Computer vision and LLM projects in Python and PyTorch, on a desktop you can explore in your browser.">
+  <meta property="og:url" content="https://mohandamr.github.io/">
+  <meta property="og:image" content="https://mohandamr.github.io/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mohandamr.github.io/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231468ee'/><path d='M8 23V10l8 8 8-8v13' fill='none' stroke='white' stroke-width='3.500' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <!-- Tells search engines who this page is about -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Mohand Amr Mostafa", "jobTitle": "Machine Learning Engineer", "url": "https://mohandamr.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Giza", "addressCountry": "EG"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Cairo University"}, "knowsAbout": ["Machine learning", "Computer vision", "Large language models", "PyTorch", "Python"], "sameAs": ["https://github.com/MohandAmr", "https://www.linkedin.com/in/mohand-amr-75083520b/", "https://www.kaggle.com/mohandamr"]}</script>
 </head>
 <body>
   <!-- Wallpaper: a drawing made of simple shapes. Its colours come from styles.css -->
@@ -24,8 +37,7 @@
   </svg>
 
   <header id="menubar">
-    <strong id="os-name"></strong>
-    <span id="active-app">Desktop</span>
+    <div id="menus"></div>
     <span class="grow"></span>
     <button id="search-btn" type="button">Search <kbd>Ctrl K</kbd></button>
     <button id="theme-btn" type="button">Light mode</button>
@@ -40,6 +52,7 @@
         <div id="big-clock"></div>
         <div id="big-date"></div>
         <p id="hello"></p>
+        <div id="quick-links"></div>
       </section>
       <section class="widget" id="calendar" aria-label="Calendar"></section>
       <section id="player" aria-label="Spotify player"></section>
@@ -50,14 +63,28 @@
   <nav id="dock" aria-label="Apps"></nav>
 
   <dialog id="search" aria-label="Search apps">
-    <input id="search-input" type="text" placeholder="Search apps and projects" autocomplete="off" aria-label="Search">
+    <input id="search-input" type="text" placeholder="Search apps, projects and skills" autocomplete="off" aria-label="Search">
     <div id="search-results"></div>
   </dialog>
 
-  <noscript>This site needs JavaScript turned on.</noscript>
+  <noscript>
+    <h1>Mohand Amr Mostafa</h1>
+    <p>Machine Learning Engineer, Giza, Egypt. This desktop needs JavaScript, but you can still use these links:</p>
+    <p><a href="cv.pdf">CV</a> <a href="https://github.com/MohandAmr">GitHub</a> <a href="https://www.linkedin.com/in/mohand-amr-75083520b/">LinkedIn</a></p>
+    <h2>Projects</h2>
+    <ul>
+      <li><a href="https://github.com/MohandAmr/driver-behaviour-classification-yolov8">Driver Behaviour Classification</a>: My A+ graduation project. It uses YOLOv8 to classify 10 in-car behaviours, including drowsiness and phone use, gives real-time alerts, and is served as a REST API in Docker.</li>
+      <li><a href="https://github.com/MohandAmr/rag-document-assistant">RAG Document Assistant</a>: Answers questions about PDFs and notes, and cites its sources. It refuses off-topic questions instead of guessing. I compared 3 chunk sizes on 16 labelled questions, and the best reached an MRR@4 of 0.91 on a small sample set.</li>
+      <li><a href="https://github.com/MohandAmr/phi3-information-extraction">LLM Information Extraction with Phi-3</a>: Turns job postings into validated JSON with a model that runs locally, with no paid API. When validation fails, the errors go back to the model so it can correct itself.</li>
+      <li><a href="https://github.com/MohandAmr/object-detection-segmentation">Object Detection, Tracking and Segmentation</a>: A video pipeline that follows each object with a stable ID and counts line crossings once per ID, plus a U-Net written from scratch for pet segmentation.</li>
+      <li><a href="https://github.com/MohandAmr/image-classification-transfer-learning">Image Classification with Transfer Learning</a>: Two-stage ResNet fine-tuning on Oxford 102 Flowers with only 10 training images per class, plus a from-scratch baseline to compare against.</li>
+    </ul>
+  </noscript>
+  <div id="toast" role="status"></div>
   <!-- The changing number makes browsers load the newest config.js, not an old saved copy -->
   <script>document.write('<script src="config.js?t=' + Math.floor(Date.now() / 60000) + '"><\/script>');</script>
-  <script src="icons.js"></script>
-  <script src="script.js"></script>
+  <script src="icons.js?v=4"></script>
+  <script src="neural.js?v=4"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
